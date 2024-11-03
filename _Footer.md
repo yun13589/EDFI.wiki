@@ -1,0 +1,2 @@
+Kurniawan, Asep. Yun, Yun. 2021. Entrepreneurship Competency Model Through Supply Chain Integration on Competitive Advantage in Small Businesses in The Food and Beverage Sector in North Bandung Area. International Business and Accounting Research Journal. 5 (2), 158-166 
+Maulana, Rifky Daffa. Yun Yun. 2024[PENGARUH KUALITAS PELAYANAN TERHADAP LOYALITAS KONSUMEN MELALUI KEPUASAN PELANGGAN PADA PT. POS INDONESIA](http://repository.unjani.ac.id/index.php?p=show_detail&id=5284). Journal of Economic, Business and Accounting (COSTING) 7 (4), 7484-7493
